@@ -1,16 +1,16 @@
 ﻿
-<local:MyHint Text="欢迎使用JOj0's server client 1.0" Theme="blue" />
+<local:MyHint Text="欢迎使用JOj0's server client" Theme="blue" />
 
 <local:MyHint Text="服务器公告&#xA;" Theme="yellow">
-<TextBlock FontSize="16" TextWrapping="Wrap" Text="暂定IP:&#xA;    57c42474b0ea.ofalias.net:58858&#xA;    服务器状态：开放中……" />
+<TextBlock FontSize="16" TextWrapping="Wrap" Text="暂定IP:&#xA;    57c42474b0ea.ofalias.net:58858&#xA;    服务器状态：由于特殊情况无法开服，需要服务端的加QQ问我要" />
 </local:MyHint>
 
-<TextBlock FontSize="12" Text="修改时间：2026.6.27 16：00" Foreground="#FF0000FF" HorizontalAlignment="Right" Margin="0,-15,5,0" />
+<TextBlock FontSize="12" Text="修改时间：2026.6.29 21：00" Foreground="#FF0000FF" HorizontalAlignment="Right" Margin="0,-15,5,0" />
 
 <local:MyButton Margin="-150,-120,0,0" Width="120" Height="32" Text="进入服务器" ColorType="red" EventType="启动游戏" EventData="1.20.1-Forge-for-JOj0's server|57c42474b0ea.ofalias.net:58858" ToolTip="启动游戏并加入服务器" />
 <local:MyButton Margin="120,-120,0,0" Width="120" Height="32" ColorType="Red" Text="复制服务器IP" EventType="复制文本" EventData="57c42474b0ea.ofalias.net:58858" ToolTip="进入游戏->多人游戏->添加服务器->输入服务器ip" />
 
-<local:MyCard Title="下载更新模组包" Margin="0,5,10,10" CanSwap="True" IsSwapped="True">
+<local:MyCard Title="下载更新模组包 最新版1.2" Margin="0,5,10,10" CanSwap="True" IsSwapped="True">
 	<StackPanel Margin="20,30,10,20">
 		<TextBlock FontSize="14" TextWrapping="Wrap" Text="如进入服务器时提示模组版本问题可点击这里更新模组包。&#xA;即更换整个[mods]文件夹 "/>
 		<local:MyButton Grid.Column="0" Margin="0,5,10,0" Height="35" Text="点击查看更新" ToolTip="前往网页下载" EventType="打开网页" EventData="https://shv-mcserverclient.pages.dev/downloadclient.html" />
